@@ -18,6 +18,7 @@ def inicializa():
     n_galinhas = 12
     galinhas = []
 
+
     for i in range(n_galinhas): 
         galinha = Chicken(random.randint(100,700),random.randint(200, 400))
         galinhas.append(galinha)

@@ -8,7 +8,7 @@ class Player:
 
 class Chicken:
     
-    def __init__(self, x, y, vx = 0.5, vy = 0.5):
+    def __init__(self, x, y, vx = 0.05, vy = 0.05):
        self.x = x 
        self.y = y 
        self.vx = vx 
